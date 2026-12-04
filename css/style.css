@@ -1628,6 +1628,25 @@ input:focus {
     flex: 1;
 }
 
+.journal-link {
+    flex: 1;
+    min-width: 0;
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.journal-link:hover,
+.journal-link:focus-visible {
+    color: var(--primary-color);
+    text-decoration-thickness: 2px;
+}
+
+.journal-link:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 4px;
+}
+
 .journal-item:hover {
     background: rgba(0, 86, 179, 0.08) !important;
     border-color: rgba(0, 86, 179, 0.2) !important;

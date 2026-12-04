@@ -1632,14 +1632,13 @@ input:focus {
     flex: 1;
     min-width: 0;
     color: inherit;
-    text-decoration: underline;
-    text-underline-offset: 3px;
+    text-decoration: none;
 }
 
 .journal-link:hover,
 .journal-link:focus-visible {
     color: var(--primary-color);
-    text-decoration-thickness: 2px;
+    text-decoration: none;
 }
 
 .journal-link:focus-visible {
